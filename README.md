@@ -15,5 +15,5 @@ text, 1-500 characters, not only white space) and writes it to
 
 The recipe was chosen from a 16-candidate elimination tournament judged
 on ratio accuracy, clarity of steps, and how easy it is to follow at
-home: 4g matcha, 60g water at 80°C, 170g cold milk, 10g honey, 100g
-ice — 344g in total, one real glass.
+home: 4g matcha, 60g water at 75°C, 170g cold whole milk, 10g honey
+(sweetener), 100g ice — 344g in total, one real glass.
